@@ -78,7 +78,7 @@
     .hero {
       background: var(--bg);
       text-align: center;
-      padding: 120px 24px 100px;
+      padding: 80px 24px 48px;
       position: relative;
       overflow: hidden;
     }
@@ -514,6 +514,24 @@
   </div>
 </section>
 
+<!-- ══════════════ INTRODUCTION ══════════════ -->
+<section class="section-block" style="padding-top: 72px; padding-bottom: 72px;">
+  <div class="container">
+    <div style="max-width: 760px; margin: 0 auto;">
+      <div class="eyebrow" style="margin-bottom: 20px;">How this guide can help you</div>
+      <p style="font-size: 1.05rem; color: var(--text); line-height: 1.85; margin-bottom: 24px;">
+        Fighting cancer is a series of very difficult battles. Patients and their families spend huge amounts of time searching for information.  From trying to find the right doctor, to understanding how to navigate test results filled with medical jargon, and everything else in between. People stay up all night long searching the Internet for answers, asking others about their experience on Facebook groups. This can  often lead to information that is suspect or flat out wrong.
+      </p>
+      <p style="font-size: 1.05rem; color: var(--text); line-height: 1.85; margin-bottom: 24px;">
+        AI can be an incredibly powerful tool for getting the information you need in a timely manner. It can search vast databases, condense entire libraries of medical knowledge, and explain it to you in terms you can understand. However, it has very specific limitations. First: AI cannot give valuable answers if it lacks clear and detailed context of your specific situation. This means information about your condition, test results, prescriptions, etc.  Second: prompting, or asking questions to an AI, is a very specific skill and whether you do it well determines the quality of the answer you will receive. Unfortunately, an AI asked in a poorly stated question, will give an answer, even if it doesn’t really have enough information to give a correct answer
+      </p>
+      <p style="font-size: 1.05rem; color: var(--text); line-height: 1.85;">
+        The purpose of this guide is to show you how to leverage the power of AI.  By giving it context and well written prompts, it can answer questions specifically about your loved one’s circumstances and give you the best possible answers to take to your doctor and care team and to keep you as informed as possible.
+      </p>
+    </div>
+  </div>
+</section>
+
 <hr class="section-divider" />
 
 <!-- ══════════════ GOAL ══════════════ -->
@@ -536,7 +554,7 @@
   <div class="section-title">
     <div class="eyebrow">The Guide</div>
     <h2>Your 10-Step Guide</h2>
-    <p>Follow these steps to become a prepared, informed patient at every visit.</p>
+    <p>Start by filling out the patient questionnaire, then follow these steps to organize information and prepare for every appointment.</p>
   </div>
 
   <!-- STEPS GRID -->
@@ -546,6 +564,32 @@
     <div class="step-card">
       <div class="step-header">
         <div class="step-number">1</div>
+        <div class="step-title-text">
+          <span>Start Here</span>
+          <h3>Fill Out the Patient Questionnaire</h3>
+        </div>
+      </div>
+      <div class="step-body">
+        <p>Before opening ChatGPT, fill out the patient questionnaire to capture all key information about your patient in one place. This becomes the foundation for every AI conversation.</p>
+        <ul>
+          <li>Covers diagnosis, medications, test results, and treatment history</li>
+          <li>Takes about 10–15 minutes to complete</li>
+          <li>Download the result as a text file when done</li>
+        </ul>
+        <div class="tip-box">
+          <span class="tip-icon">&#128204;</span>
+          <p>This document is the single most important thing you can give to an AI. The more complete it is, the better every answer will be.</p>
+        </div>
+        <div style="margin-top: 14px;">
+          <a href="questionnaire.html" style="display:inline-block;background:var(--accent);color:#000;text-decoration:none;border-radius:8px;padding:10px 24px;font-size:0.88rem;font-weight:800;letter-spacing:0.02em;">Open Questionnaire &rarr;</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 2 -->
+    <div class="step-card">
+      <div class="step-header">
+        <div class="step-number">2</div>
         <div class="step-title-text">
           <span>Getting Started</span>
           <h3>Create a Project</h3>
@@ -565,18 +609,19 @@
       </div>
     </div>
 
-    <!-- STEP 2 -->
+    <!-- STEP 3 -->
     <div class="step-card">
       <div class="step-header">
-        <div class="step-number">2</div>
+        <div class="step-number">3</div>
         <div class="step-title-text">
           <span>Organizing Records</span>
           <h3>Add Your Files</h3>
         </div>
       </div>
       <div class="step-body">
-        <p>Upload all available health documents into the project. Examples include:</p>
+        <p>Upload your health documents into the project. <strong>Start with the completed questionnaire from Step 1</strong> — it gives the AI the essential context it needs before anything else.</p>
         <ul>
+          <li><strong>First:</strong> Your completed patient questionnaire</li>
           <li>Doctor notes (PDF or text)</li>
           <li>Lab results</li>
           <li>Medication lists</li>
@@ -597,10 +642,10 @@
       </div>
     </div>
 
-    <!-- STEP 3 -->
+    <!-- STEP 4 -->
     <div class="step-card">
       <div class="step-header">
-        <div class="step-number">3</div>
+        <div class="step-number">4</div>
         <div class="step-title-text">
           <span>Building a Foundation</span>
           <h3>Create a Patient Summary</h3>
@@ -616,29 +661,6 @@
           <span class="tip-icon">&#128204;</span>
           <p>Save this summary and update it after every new visit or test result.</p>
         </div>
-      </div>
-    </div>
-
-    <!-- STEP 4 -->
-    <div class="step-card">
-      <div class="step-header">
-        <div class="step-number">4</div>
-        <div class="step-title-text">
-          <span>Daily Tracking</span>
-          <h3>Build a Questionnaire</h3>
-        </div>
-      </div>
-      <div class="step-body">
-        <p>Create a structured, repeatable format to track daily changes.</p>
-        <div class="prompt-box">
-          <div class="prompt-label">&#128172; Example Prompt</div>
-          <p>"Create a daily questionnaire to track symptoms, side effects, energy, sleep, and pain level."</p>
-        </div>
-        <ul>
-          <li>Use it every day</li>
-          <li>Paste answers directly into the project</li>
-          <li>Consistency helps reveal patterns over time</li>
-        </ul>
       </div>
     </div>
 
